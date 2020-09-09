@@ -6,7 +6,7 @@
 
 ## Introduction and Classical Algorithms
 
-* **[On the Qubit Routing problem](https://arxiv.org/abs/1902.08091): Introduction to the problem of qubit routing and a simple graph based greedy implementation that is used in the Cambridge t|ket> compiler.
+* **[On the Qubit Routing problem](https://arxiv.org/abs/1902.08091)**: Introduction to the problem of qubit routing and a simple graph based greedy implementation that is used in the Cambridge t|ket> compiler.
 
 * **[Using Reinforcement Learning to find Efficient Qubit Routing Policies for Deployment in Near-term Quantum Computers](https://arxiv.org/pdf/1812.11619.pdf)**: Introduces Q-Learning to solve the problem of Qubit Routing as a Markovian decision process in a combinatorial action space. Presents how the combinatorial action space can be dealt with simply (albeit not as correctly) in RL problems without getting exponential space or time bloat.
 
