@@ -1,0 +1,1 @@
+Please contribute all ideas that are to be considered carefully and actively here, by adding to the relevant pages and linking them here. Post other reading resources and ideas in their respective pages.
