@@ -9,6 +9,7 @@
 ## Introduction and Classical Algorithms
 
 * **[On the Qubit Routing problem](https://arxiv.org/abs/1902.08091)**: Introduction to the problem of qubit routing and a simple graph based greedy implementation that is used in the Cambridge t|ket> compiler.
+* **[An Efficient Methodology for Mapping Quantum Circuits to the IBM QX Architectures](https://arxiv.org/pdf/1712.04722.pdf)**: A set of classical methodologies and optimizations particularly for the IBM architectures and relevant benchmarks on them.
 
 ## Hardware and Physics Based
 
