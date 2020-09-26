@@ -10,6 +10,8 @@
 
 * **[On the Qubit Routing problem](https://arxiv.org/abs/1902.08091)**: Introduction to the problem of qubit routing and a simple graph based greedy implementation that is used in the Cambridge t|ket> compiler.
 * **[An Efficient Methodology for Mapping Quantum Circuits to the IBM QX Architectures](https://arxiv.org/pdf/1712.04722.pdf)**: A set of classical methodologies and optimizations particularly for the IBM architectures and relevant benchmarks on them.
+* **[A QUBO formulation for qubit allocation](https://arxiv.org/pdf/2009.00140.pdf)**: Quadratic Unconstrained Binary Optimization phrasing of the Qubit allocation problem. (seems to be in line with the annealer models)
+* **[Qubit Mapping Based on Subgraph Isomorphism and Filtered Depth-Limited Search](https://arxiv.org/pdf/2004.07138.pdf)**: Another paper that uses Subgraph isomorphism equivalent of the problem and graph search with heuristics.
 
 ## Hardware and Physics Based
 
